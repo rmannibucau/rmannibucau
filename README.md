@@ -11,7 +11,7 @@
 
 <img src="book.png" width="16" height="20"> Book: [packtpub.com java-ee-8-high-performance](https://www.packtpub.com/product/java-ee-8-high-performance/9781788473064)
 
-:construction_worker: Currently working for [Yupiik](http://www.yupiik.com/)
+:construction_worker: Currently working for [OrangeLogic](http://www.orangelogic.com/)
 
 :fireworks: Apache (ASF): [Committer list](https://home.apache.org/committer-index.html#rmannibucau)
 
