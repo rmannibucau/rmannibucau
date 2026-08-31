@@ -17,6 +17,6 @@
 
 :sparkler: Yupiik OSS: [Yupiik OSS](https://www.yupiik.io/projects.html)
 
-Had been a Java guy for more 14+ years and became a Java/C# architect in 2024!
+A Tech and Java guy for more 16+ years!
 
-Javaccino founder (Java/Kubernetes service company).
+[Javaccino](https://javaccino.dev/) founder (Java/Kubernetes service company).
