@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500" role="img" aria-labelledby="title description">
+<title id="title">Recent public activity</title>
+<desc id="description">Selected public activity, not a complete contribution history.</desc>
+<style>
+  text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:#1f2328;font-size:14px}
+  .muted{fill:#59636e}.small{font-size:12px}.end{text-anchor:end}
+  .heading{font-size:16px;font-weight:600}.number,.section{font-weight:600}
+  .event{fill:#0969da;font-size:14px;font-weight:600}
+  .divider,.timeline{stroke:#d1d9e0;stroke-width:1;fill:none}
+  .timeline{stroke-width:2}.dot{fill:#f6f8fa;stroke:#9198a1;stroke-width:1.5}
+  @media(prefers-color-scheme:dark){
+    text{fill:#f0f6fc}.muted{fill:#9198a1}.event{fill:#4493f8}
+    .divider,.timeline{stroke:#3d444d}.dot{fill:#151b23;stroke:#9198a1}
+  }
+</style>
+<path d="M16 39H384" class="divider"/>
+<text x="16" y="24" class="heading">Recent public activity</text>
+<text x="16" y="57" class="muted small">Across personal and organization repositories</text>
+<path d="M24 88V373" class="timeline"/>
+<circle cx="24" cy="88" r="6" class="dot"/>
+<text x="43" y="92" class="muted small">2026-11-26</text>
+<text x="43" y="111" class="event">apache/maven</text>
+<text x="43" y="128" class="muted small">Issue closed in</text>
+<circle cx="24" cy="145" r="6" class="dot"/>
+<text x="43" y="149" class="muted small">2026-11-26</text>
+<text x="43" y="168" class="event">apache/maven</text>
+<text x="43" y="185" class="muted small">Pull request merged in</text>
+<circle cx="24" cy="202" r="6" class="dot"/>
+<text x="43" y="206" class="muted small">2026-11-26</text>
+<text x="43" y="225" class="event">rmannibucau/junit5</text>
+<text x="43" y="242" class="muted small">Pushed code to</text>
+<circle cx="24" cy="259" r="6" class="dot"/>
+<text x="43" y="263" class="muted small">2026-11-26</text>
+<text x="43" y="282" class="event">yupiik/jdbcsh</text>
+<text x="43" y="299" class="muted small">Pull request merged in</text>
+<circle cx="24" cy="316" r="6" class="dot"/>
+<text x="43" y="320" class="muted small">2026-11-26</text>
+<text x="43" y="339" class="event">rmannibucau/sdk</text>
+<text x="43" y="356" class="muted small">Pushed code to</text>
+<circle cx="24" cy="373" r="6" class="dot"/>
+<text x="43" y="377" class="muted small">2026-11-26</text>
+<text x="43" y="396" class="event">rmannibucau/javaconferences.gith...</text>
+<text x="43" y="413" class="muted small">Pushed code to</text>
+<text x="16" y="459" class="muted small">Selected events, not a contribution total.</text>
+<text x="16" y="485" class="muted small">Public REST data / 2026-11-26 UTC</text>
+</svg>

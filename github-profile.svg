@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500" role="img" aria-labelledby="title description">
+<title id="title">Public profile</title>
+<desc id="description">Repository statistics and language bytes for owned public repositories, excluding forks.</desc>
+<style>
+  text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:#1f2328;font-size:14px}
+  .muted{fill:#59636e}.small{font-size:12px}.end{text-anchor:end}
+  .heading{font-size:16px;font-weight:600}.number,.section{font-weight:600}
+  .event{fill:#0969da;font-size:14px;font-weight:600}
+  .divider,.timeline{stroke:#d1d9e0;stroke-width:1;fill:none}
+  .timeline{stroke-width:2}.dot{fill:#f6f8fa;stroke:#9198a1;stroke-width:1.5}
+  @media(prefers-color-scheme:dark){
+    text{fill:#f0f6fc}.muted{fill:#9198a1}.event{fill:#4493f8}
+    .divider,.timeline{stroke:#3d444d}.dot{fill:#151b23;stroke:#9198a1}
+  }
+</style>
+<path d="M16 39H384" class="divider"/>
+<text x="16" y="24" class="heading">Public profile</text>
+<text x="16" y="57" class="muted small">@rmannibucau / joined 2011</text>
+<text x="16" y="90" class="muted">Public repositories (including forks)</text>
+<text x="384" y="90" class="number end">374</text>
+<text x="16" y="120" class="muted">Original public repositories</text>
+<text x="384" y="120" class="number end">191</text>
+<text x="16" y="150" class="muted">Stars on original repositories</text>
+<text x="384" y="150" class="number end">141</text>
+<text x="16" y="180" class="muted">Forks of original repositories</text>
+<text x="384" y="180" class="number end">119</text>
+<text x="16" y="210" class="muted">Followers</text>
+<text x="384" y="210" class="number end">153</text>
+<path d="M16 231H384" class="divider"/>
+<text x="16" y="257" class="section">Languages</text>
+<text x="16" y="277" class="muted small">Code bytes across original public repositories</text>
+<defs><clipPath id="bar"><rect x="16" y="293" width="368" height="8" rx="4"/></clipPath></defs>
+<rect x="16" y="293" width="368" height="8" rx="4" fill="#8b949e"/>
+<g clip-path="url(#bar)">
+<rect x="16.000" y="293" width="189.753" height="8" fill="#e34c26"/>
+<rect x="205.753" y="293" width="75.458" height="8" fill="#b07219"/>
+<rect x="281.211" y="293" width="75.243" height="8" fill="#f1e05a"/>
+<rect x="356.455" y="293" width="13.386" height="8" fill="#9b4fda"/>
+<rect x="369.841" y="293" width="11.001" height="8" fill="#8b6ccc"/>
+<rect x="380.841" y="293" width="1.528" height="8" fill="#3178c6"/>
+<rect x="382.369" y="293" width="0.835" height="8" fill="#c6538c"/>
+<rect x="383.205" y="293" width="0.471" height="8" fill="#4298b8"/>
+</g>
+<circle cx="20" cy="324" r="4" fill="#e34c26"/>
+<text x="31" y="329" class="small">HTML</text>
+<text x="192" y="329" class="muted small end">51.6%</text>
+<circle cx="212" cy="324" r="4" fill="#b07219"/>
+<text x="223" y="329" class="small">Java</text>
+<text x="384" y="329" class="muted small end">20.5%</text>
+<circle cx="20" cy="351" r="4" fill="#f1e05a"/>
+<text x="31" y="356" class="small">JavaScript</text>
+<text x="192" y="356" class="muted small end">20.4%</text>
+<circle cx="212" cy="351" r="4" fill="#9b4fda"/>
+<text x="223" y="356" class="small">C#</text>
+<text x="384" y="356" class="muted small end">3.6%</text>
+<circle cx="20" cy="378" r="4" fill="#8b6ccc"/>
+<text x="31" y="383" class="small">CSS</text>
+<text x="192" y="383" class="muted small end">3.0%</text>
+<circle cx="212" cy="378" r="4" fill="#3178c6"/>
+<text x="223" y="383" class="small">TypeScript</text>
+<text x="384" y="383" class="muted small end">0.4%</text>
+<circle cx="20" cy="405" r="4" fill="#c6538c"/>
+<text x="31" y="410" class="small">SCSS</text>
+<text x="192" y="410" class="muted small end">0.2%</text>
+<circle cx="212" cy="405" r="4" fill="#4298b8"/>
+<text x="223" y="410" class="small">Groovy</text>
+<text x="384" y="410" class="muted small end">0.1%</text>
+<text x="16" y="438" class="muted small">Other languages: 0.1%</text>
+<text x="16" y="459" class="muted small">Repository statistics, not a skills ranking.</text>
+<text x="16" y="485" class="muted small">Public REST data / 2026-11-26 UTC</text>
+</svg>
