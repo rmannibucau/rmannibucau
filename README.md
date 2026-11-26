@@ -15,8 +15,8 @@
 
 :fireworks: Apache (ASF): [Committer list](https://home.apache.org/committer-index.html#rmannibucau)
 
-:sparkler: Yupiik OSS: [Yupiik OSS](https://www.yupiik.io/projects.html)
+:sparkler: Founder of Yupiik OSS: [Yupiik OSS](https://www.yupiik.io/projects.html)
 
 A Tech and Java guy for more 16+ years!
 
-[Javaccino](https://javaccino.dev/) founder (Java/Kubernetes service company).
+[Javaccino](https://javaccino.dev/) founder (Java/Kubernetes/AI service company).
