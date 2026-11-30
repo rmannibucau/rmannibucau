@@ -18,29 +18,29 @@
 <text x="16" y="57" class="muted small">Across personal and organization repositories</text>
 <path d="M24 88V373" class="timeline"/>
 <circle cx="24" cy="88" r="6" class="dot"/>
-<text x="43" y="92" class="muted small">2026-11-27</text>
-<text x="43" y="111" class="event">apache/hop</text>
-<text x="43" y="128" class="muted small">Pull request merged in</text>
+<text x="43" y="92" class="muted small">2026-11-30</text>
+<text x="43" y="111" class="event">dependency-check/DependencyCheck</text>
+<text x="43" y="128" class="muted small">Issue opened in</text>
 <circle cx="24" cy="145" r="6" class="dot"/>
-<text x="43" y="149" class="muted small">2026-11-26</text>
-<text x="43" y="168" class="event">rmannibucau/rmannibucau</text>
-<text x="43" y="185" class="muted small">Pushed code to</text>
+<text x="43" y="149" class="muted small">2026-11-29</text>
+<text x="43" y="168" class="event">yupiik/tools-maven-plugin</text>
+<text x="43" y="185" class="muted small">Pull request merged in</text>
 <circle cx="24" cy="202" r="6" class="dot"/>
-<text x="43" y="206" class="muted small">2026-11-26</text>
-<text x="43" y="225" class="event">apache/maven-scripting-plugin</text>
+<text x="43" y="206" class="muted small">2026-11-27</text>
+<text x="43" y="225" class="event">rmannibucau/rmannibucau.github.com</text>
 <text x="43" y="242" class="muted small">Pushed code to</text>
 <circle cx="24" cy="259" r="6" class="dot"/>
-<text x="43" y="263" class="muted small">2026-11-26</text>
-<text x="43" y="282" class="event">rmannibucau/yupiik-ai</text>
-<text x="43" y="299" class="muted small">Pushed code to</text>
+<text x="43" y="263" class="muted small">2026-11-27</text>
+<text x="43" y="282" class="event">apache/hop</text>
+<text x="43" y="299" class="muted small">Pull request merged in</text>
 <circle cx="24" cy="316" r="6" class="dot"/>
 <text x="43" y="320" class="muted small">2026-11-26</text>
-<text x="43" y="339" class="event">apache/maven</text>
-<text x="43" y="356" class="muted small">Issue closed in</text>
+<text x="43" y="339" class="event">rmannibucau/rmannibucau</text>
+<text x="43" y="356" class="muted small">Pushed code to</text>
 <circle cx="24" cy="373" r="6" class="dot"/>
 <text x="43" y="377" class="muted small">2026-11-26</text>
-<text x="43" y="396" class="event">apache/maven</text>
+<text x="43" y="396" class="event">apache/maven-scripting-plugin</text>
 <text x="43" y="413" class="muted small">Pushed code to</text>
 <text x="16" y="459" class="muted small">Selected events, not a contribution total.</text>
-<text x="16" y="485" class="muted small">Public REST data / 2026-11-29 UTC</text>
+<text x="16" y="485" class="muted small">Public REST data / 2026-11-30 UTC</text>
 </svg>
