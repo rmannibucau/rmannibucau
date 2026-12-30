@@ -32,13 +32,13 @@
 <defs><clipPath id="bar"><rect x="16" y="293" width="368" height="8" rx="4"/></clipPath></defs>
 <rect x="16" y="293" width="368" height="8" rx="4" fill="#8b949e"/>
 <g clip-path="url(#bar)">
-<rect x="16.000" y="293" width="190.195" height="8" fill="#e34c26"/>
-<rect x="206.195" y="293" width="75.047" height="8" fill="#b07219"/>
-<rect x="281.242" y="293" width="74.907" height="8" fill="#f1e05a"/>
-<rect x="356.149" y="293" width="13.313" height="8" fill="#9b4fda"/>
-<rect x="369.462" y="293" width="11.396" height="8" fill="#8b6ccc"/>
-<rect x="380.858" y="293" width="1.520" height="8" fill="#3178c6"/>
-<rect x="382.378" y="293" width="0.831" height="8" fill="#c6538c"/>
+<rect x="16.000" y="293" width="190.158" height="8" fill="#e34c26"/>
+<rect x="206.158" y="293" width="75.103" height="8" fill="#b07219"/>
+<rect x="281.261" y="293" width="74.893" height="8" fill="#f1e05a"/>
+<rect x="356.154" y="293" width="13.311" height="8" fill="#9b4fda"/>
+<rect x="369.465" y="293" width="11.394" height="8" fill="#8b6ccc"/>
+<rect x="380.859" y="293" width="1.520" height="8" fill="#3178c6"/>
+<rect x="382.379" y="293" width="0.830" height="8" fill="#c6538c"/>
 <rect x="383.209" y="293" width="0.469" height="8" fill="#4298b8"/>
 </g>
 <circle cx="20" cy="324" r="4" fill="#e34c26"/>
@@ -67,5 +67,5 @@
 <text x="384" y="410" class="muted small end">0.1%</text>
 <text x="16" y="438" class="muted small">Other languages: 0.1%</text>
 <text x="16" y="459" class="muted small">Repository statistics, not a skills ranking.</text>
-<text x="16" y="485" class="muted small">Public REST data / 2026-12-29 UTC</text>
+<text x="16" y="485" class="muted small">Public REST data / 2026-12-30 UTC</text>
 </svg>
